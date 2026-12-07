@@ -127,7 +127,7 @@ export default function ZimAntragschecklisteSeite() {
               {
                 icon: CheckCircle2,
                 title: "Finanzierungsplan",
-                text: "Personalkosten, Sachkosten, Fremdleistungen, Gemeinkostenpauschalen, Darstellung Eigenanteil + Förderquote",
+                text: "Personalkosten, Fremdleistungen und übrige Kosten (Material, Abschreibungen, zusätzliche Gemeinkosten – einzeln aufgestellt, max. 100 % der Personalkosten), Darstellung Eigenanteil + Förderquote",
               },
               {
                 icon: Users,

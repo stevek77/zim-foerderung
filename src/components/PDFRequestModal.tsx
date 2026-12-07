@@ -14,10 +14,11 @@ export interface CalculationSnapshot {
   auftraegeDritte: number;
   materialkosten: number;
   geraeteAbschreibung: number;
+  weitereKosten: number;
   laufzeitMonate: number;
   foerderquote: number;
-  direkteKosten: number;
-  gemeinkosten: number;
+  projektkosten: number;
+  uebrigeKuerzung: number;
   zuwendungsfaehigeKosten: number;
   gedeckelteKosten: number;
   zuwendung: number;
@@ -139,6 +140,7 @@ export default function PDFRequestModal({
       ["Aufträge an Dritte", formatCurrency(snapshot.auftraegeDritte)],
       ["Materialkosten", formatCurrency(snapshot.materialkosten)],
       ["Geräteabschreibung", formatCurrency(snapshot.geraeteAbschreibung)],
+      ["Weitere übrige Kosten", formatCurrency(snapshot.weitereKosten)],
       ["Projektlaufzeit", `${snapshot.laufzeitMonate} Monate`],
     ];
     doc.setFont("helvetica", "normal");
@@ -159,16 +161,28 @@ export default function PDFRequestModal({
     y += 18;
 
     const costs: [string, string][] = [
-      ["Direkte Projektkosten", formatCurrency(snapshot.direkteKosten)],
-      [
-        "Gemeinkostenpauschale (20% AGVO)",
-        formatCurrency(snapshot.gemeinkosten),
-      ],
-      [
-        "Zuwendungsfähige Kosten",
-        formatCurrency(snapshot.zuwendungsfaehigeKosten),
-      ],
+      ["Projektkosten gesamt", formatCurrency(snapshot.projektkosten)],
     ];
+    const auftraegeKuerzung = Math.max(
+      0,
+      snapshot.auftraegeDritte - Math.round(snapshot.personalkosten * 0.35),
+    );
+    if (auftraegeKuerzung > 0) {
+      costs.push([
+        "Kürzung Aufträge an Dritte (max. 35 % der Personalkosten)",
+        `−${formatCurrency(auftraegeKuerzung)}`,
+      ]);
+    }
+    if (snapshot.uebrigeKuerzung > 0) {
+      costs.push([
+        "Kürzung übrige Kosten (max. 100 % der Personalkosten)",
+        `−${formatCurrency(snapshot.uebrigeKuerzung)}`,
+      ]);
+    }
+    costs.push([
+      "Zuwendungsfähige Kosten",
+      formatCurrency(snapshot.zuwendungsfaehigeKosten),
+    ]);
     if (snapshot.isCapped) {
       costs.push([
         `Deckelung auf ${formatCurrency(snapshot.cap)}`,
@@ -198,7 +212,7 @@ export default function PDFRequestModal({
     doc.setFontSize(8);
     doc.setTextColor(120, 120, 120);
     const hinweis = doc.splitTextToSize(
-      "Diese Schätzung basiert auf ZIM-Richtlinie V5 (01.11.2024). Förderquoten gemäß BMWK. Gemeinkostenpauschale max. 20% der direkten Projektkosten (AGVO). Aufträge an Dritte bis 35% der Personalkosten direkt ansetzbar. Tatsächliche Förderhöhe kann je nach Projektdetails abweichen.",
+      "Diese Schätzung basiert auf der ZIM-Richtlinie V5 (01.11.2024), Nr. 5.3.1. Aufträge an Dritte sind bis 35 % der Personalkosten zuwendungsfähig. Übrige Kosten (Material, Geräteabschreibung, zusätzliche Gemeinkosten u. a.) werden einzeln ermittelt, nicht pauschal, und sind für Unternehmen auf 100 % der Personalkosten begrenzt. Externe Beratung ist nicht förderfähig. Tatsächliche Förderhöhe kann je nach Projektdetails abweichen.",
       pageWidth - 2 * marginX,
     );
     doc.text(hinweis, marginX, y);
