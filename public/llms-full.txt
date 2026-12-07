@@ -159,7 +159,6 @@ Förder-Kompass arbeitet grundsätzlich mit **allen deutschen Hochschulen und Fo
 Gesamtdauer von Erstberatung bis Antragseinreichung: 4–8 Wochen.
 
 ### Unique Selling Points
-- **50+ bewilligte ZIM-Projekte**
 - **100 % erfolgsbasiert** — 0 € bei Ablehnung (für Hochschulen grundsätzlich kostenfrei)
 - **KI-gestützter Antragsprozess** — proprietärer ZIM-Antragsgenerator
 - **KI-gestützte Partnersuche** für Hochschul-Unternehmens-Matching
