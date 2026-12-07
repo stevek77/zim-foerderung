@@ -120,6 +120,7 @@ export default function ZimRechner() {
   const [auftraegeDritte, setAuftraegeDritte] = useState(50000);
   const [materialkosten, setMaterialkosten] = useState(20000);
   const [geraeteAbschreibung, setGeraeteAbschreibung] = useState(10000);
+  const [weitereKosten, setWeitereKosten] = useState(20000);
   const [laufzeitMonate, setLaufzeitMonate] = useState(24);
   const [pdfModalOpen, setPdfModalOpen] = useState(false);
 
@@ -130,39 +131,57 @@ export default function ZimRechner() {
       maximumFractionDigits: 0,
     }).format(value);
 
-  // Aufträge an Dritte: max 35% der Personalkosten
-  const auftraegeMax = Math.round(personalkosten * 0.35);
+  // ZIM-Richtlinie V5, Nr. 5.3.1:
+  // b) Aufträge an Dritte: max. 35 % der Personalkosten zuwendungsfähig
+  // c) Übrige Kosten (Material, Abschreibungen, zusätzliche Gemeinkosten u. a.):
+  //    für Unternehmen max. 100 % der Personalkosten, einzeln ermittelt – keine Pauschale
+  const AUFTRAEGE_ANTEIL = 0.35;
+  const UEBRIGE_ANTEIL = 1.0;
+
+  const auftraegeMax = Math.round(personalkosten * AUFTRAEGE_ANTEIL);
   const auftraegeWarning =
     auftraegeDritte > auftraegeMax
-      ? `Überschreitet 35% der Personalkosten (${formatCurrency(auftraegeMax)}). Der Überhang kann ggf. über die Gemeinkostenpauschale abgebildet werden.`
+      ? `Überschreitet 35 % der Personalkosten (${formatCurrency(auftraegeMax)}). Der Überhang ist nicht zuwendungsfähig.`
+      : undefined;
+
+  const uebrigeMax = Math.round(personalkosten * UEBRIGE_ANTEIL);
+  const uebrigeSumme = materialkosten + geraeteAbschreibung + weitereKosten;
+  const uebrigeWarning =
+    uebrigeSumme > uebrigeMax
+      ? `Material, Geräte und weitere übrige Kosten zusammen (${formatCurrency(uebrigeSumme)}) überschreiten 100 % der Personalkosten (${formatCurrency(uebrigeMax)}). Der Überhang ist nicht zuwendungsfähig.`
       : undefined;
 
   const result = useMemo(() => {
     const foerderquote = FUNDING_RATES[projectType][companySize];
 
-    // Aufträge an Dritte: max 35% der Personalkosten directly eligible
-    const auftraegeAnrechenbar = Math.min(auftraegeDritte, personalkosten * 0.35);
+    const auftraegeAnrechenbar = Math.min(
+      auftraegeDritte,
+      Math.round(personalkosten * AUFTRAEGE_ANTEIL),
+    );
 
-    // Direct project costs (Personalkosten + Aufträge + Material + Geräte)
-    const direkteKosten =
-      personalkosten + auftraegeAnrechenbar + materialkosten + geraeteAbschreibung;
+    const uebrigeKosten = materialkosten + geraeteAbschreibung + weitereKosten;
+    const uebrigeAnrechenbar = Math.min(
+      uebrigeKosten,
+      Math.round(personalkosten * UEBRIGE_ANTEIL),
+    );
+    const uebrigeKuerzung = uebrigeKosten - uebrigeAnrechenbar;
 
-    // Gemeinkosten: max 20% der direkten Projektkosten (AGVO 2023)
-    const gemeinkosten = Math.round(direkteKosten * 0.2);
+    // Alle eingegebenen Projektkosten (auch nicht zuwendungsfähige Anteile)
+    const projektkosten = personalkosten + auftraegeDritte + uebrigeKosten;
 
-    // Total eligible costs
-    const zuwendungsfaehigeKosten = direkteKosten + gemeinkosten;
+    // Zuwendungsfähige Kosten
+    const zuwendungsfaehigeKosten =
+      personalkosten + auftraegeAnrechenbar + uebrigeAnrechenbar;
 
-    // Apply cost cap on zuwendungsfähige Kosten
+    // Höchstbetrag der zuwendungsfähigen Kosten (Nr. 5.4.1)
     const cap =
       projectType === "einzelprojekt" ? COST_CAPS.einzelprojekt : COST_CAPS.koop;
     const gedeckelteKosten = Math.min(zuwendungsfaehigeKosten, cap);
 
-    // Calculate funding
     const zuwendung = Math.round(gedeckelteKosten * foerderquote);
 
-    // Eigenanteil based on actual project costs
-    const eigenanteil = zuwendungsfaehigeKosten - zuwendung;
+    // Eigenanteil: alle Projektkosten abzüglich Zuschuss
+    const eigenanteil = projektkosten - zuwendung;
 
     return {
       foerderquote,
@@ -170,8 +189,11 @@ export default function ZimRechner() {
       auftraegeAnrechenbar,
       materialkosten,
       geraeteAbschreibung,
-      direkteKosten,
-      gemeinkosten,
+      weitereKosten,
+      uebrigeKosten,
+      uebrigeAnrechenbar,
+      uebrigeKuerzung,
+      projektkosten,
       zuwendungsfaehigeKosten,
       gedeckelteKosten,
       zuwendung,
@@ -186,7 +208,7 @@ export default function ZimRechner() {
     auftraegeDritte,
     materialkosten,
     geraeteAbschreibung,
-    laufzeitMonate,
+    weitereKosten,
   ]);
 
   // GA4-Event: trackCalculation debounced (2 Sek nach letzter Änderung), um
@@ -311,10 +333,23 @@ export default function ZimRechner() {
                 />
               </div>
 
-              {/* 7. Project Duration */}
+              {/* 7. Weitere übrige Kosten */}
+              <SliderInput
+                label="7. Weitere übrige Kosten"
+                sublabel="Zusätzliche Gemeinkosten, Reisekosten und sonstige projektbezogene Betriebskosten – einzeln aufzustellen, keine Pauschale. Zusammen mit Material und Geräten max. 100 % der Personalkosten."
+                min={0}
+                max={300000}
+                step={5000}
+                value={weitereKosten}
+                onChange={setWeitereKosten}
+                formatValue={formatCurrency}
+                warning={uebrigeWarning}
+              />
+
+              {/* 8. Project Duration */}
               <div>
                 <label className="block text-heading font-medium mb-2">
-                  7. Projektlaufzeit
+                  8. Projektlaufzeit
                 </label>
                 <div className="flex gap-3 flex-wrap">
                   {[12, 18, 24, 30, 36].map((months) => (
@@ -375,11 +410,19 @@ export default function ZimRechner() {
                   <span>{formatCurrency(result.geraeteAbschreibung)}</span>
                 </div>
                 <div className="flex justify-between border-b border-white/10 pb-2">
-                  <span className="text-white/60">
-                    Gemeinkosten (20% Pauschale)
-                  </span>
-                  <span>{formatCurrency(result.gemeinkosten)}</span>
+                  <span className="text-white/60">Weitere übrige Kosten</span>
+                  <span>{formatCurrency(result.weitereKosten)}</span>
                 </div>
+                {result.uebrigeKuerzung > 0 && (
+                  <div className="flex justify-between border-b border-white/10 pb-2">
+                    <span className="text-yellow-400">
+                      Kürzung übrige Kosten (max. 100 % der Personalkosten)
+                    </span>
+                    <span className="text-yellow-400">
+                      −{formatCurrency(result.uebrigeKuerzung)}
+                    </span>
+                  </div>
+                )}
 
                 <div className="flex justify-between border-b border-white/10 pb-2 pt-1 font-medium">
                   <span className="text-white/80">Zuwendungsfähige Kosten</span>
@@ -417,12 +460,14 @@ export default function ZimRechner() {
                     Hinweis zur Berechnung
                   </p>
                   <p>
-                    Dies ist eine Schätzung basierend auf der aktuellen
-                    ZIM-Richtlinie V5. Die Gemeinkostenpauschale beträgt max.
-                    20% der direkten Projektkosten (AGVO). Aufträge an Dritte
-                    sind bis 35% der Personalkosten direkt ansetzbar. Die
-                    tatsächliche Förderhöhe kann je nach Projektdetails
-                    abweichen.
+                    Dies ist eine Schätzung basierend auf der ZIM-Richtlinie
+                    V5 (Nr. 5.3.1). Aufträge an Dritte sind bis 35 % der
+                    Personalkosten zuwendungsfähig. Übrige Kosten wie Material,
+                    Geräteabschreibung und zusätzliche Gemeinkosten werden
+                    einzeln ermittelt – eine Pauschale gibt es nicht – und sind
+                    für Unternehmen auf 100 % der Personalkosten begrenzt.
+                    Externe Beratung ist nicht förderfähig. Die tatsächliche
+                    Förderhöhe kann je nach Projektdetails abweichen.
                   </p>
                 </div>
               </div>
@@ -475,10 +520,11 @@ export default function ZimRechner() {
           auftraegeDritte,
           materialkosten,
           geraeteAbschreibung,
+          weitereKosten,
           laufzeitMonate,
           foerderquote: result.foerderquote,
-          direkteKosten: result.direkteKosten,
-          gemeinkosten: result.gemeinkosten,
+          projektkosten: result.projektkosten,
+          uebrigeKuerzung: result.uebrigeKuerzung,
           zuwendungsfaehigeKosten: result.zuwendungsfaehigeKosten,
           gedeckelteKosten: result.gedeckelteKosten,
           zuwendung: result.zuwendung,
