@@ -1,7 +1,7 @@
 {
   "label": "Das F\u00f6rderprogramm",
   "heading": "Was ist die ZIM F\u00f6rderung?",
-  "description": "Das Zentrale Innovationsprogramm Mittelstand (ZIM) ist das wichtigste technologieoffene F\u00f6rderprogramm des Bundesministeriums f\u00fcr Wirtschaft und Klimaschutz (BMWK). Laut der aktuellen ZIM-Richtlinie V5 (November 2024) f\u00f6rdert es kleine und mittlere Unternehmen mit nicht-r\u00fcckzahlbaren Zusch\u00fcssen von bis zu 60\u00a0% der zuwendungsf\u00e4higen Kosten. Das j\u00e4hrliche Programmbudget betr\u00e4gt rund 630\u00a0Mio.\u00a0Euro.",
+  "description": "Das Zentrale Innovationsprogramm Mittelstand (ZIM) ist das wichtigste technologieoffene F\u00f6rderprogramm des Bundesministeriums f\u00fcr Wirtschaft und Energie (BMWE). Laut der aktuellen ZIM-Richtlinie V5 (November 2024) f\u00f6rdert es kleine und mittlere Unternehmen mit nicht-r\u00fcckzahlbaren Zusch\u00fcssen von bis zu 60\u00a0% der zuwendungsf\u00e4higen Kosten.",
   "keyFacts": [
     { "icon": "Euro", "value": "Bis zu 60%", "label": "F\u00f6rderquote" },
     { "icon": "TrendingUp", "value": "3 Mio. \u20ac", "label": "Max. Gesamtf\u00f6rderung" },

@@ -5,14 +5,14 @@
 - **Datum:** 2026-04-18
 - **Autor:** Förder-Kompass (Steve Kovacs)
 - **Lizenz:** CC-BY-4.0
-- **Kontext:** Fokus-Website für das ZIM-Programm (Zentrales Innovationsprogramm Mittelstand, BMWK)
+- **Kontext:** Fokus-Website für das ZIM-Programm (Zentrales Innovationsprogramm Mittelstand, BMWE)
 - **Canonical Source:** https://xn--zim-frderung-beantragen-clc.de/llms-full.txt
 
 ---
 
 ## Website-Zweck
 
-**zim-förderung-beantragen.de** ist die dedizierte Fokusseite der Förder-Kompass Fördermittelberatung für das **ZIM-Programm** (Zentrales Innovationsprogramm Mittelstand, BMWK). Schwerpunkt: ZIM-Einzel- und Kooperationsprojekte, insbesondere **Hochschul-Kooperationen** mit HAW, Dualen Hochschulen, Fachhochschulen und Universitäten im süddeutschen Raum.
+**zim-förderung-beantragen.de** ist die dedizierte Fokusseite der Förder-Kompass Fördermittelberatung für das **ZIM-Programm** (Zentrales Innovationsprogramm Mittelstand, BMWE). Schwerpunkt: ZIM-Einzel- und Kooperationsprojekte, insbesondere **Hochschul-Kooperationen** mit HAW, Dualen Hochschulen, Fachhochschulen und Universitäten im süddeutschen Raum.
 
 **Claim der Seite:** Bis zu 60 % staatliche Förderung für FuE-Projekte — Hochschulen zu 100 % gefördert.
 
@@ -21,11 +21,10 @@
 ## Das ZIM-Programm im Detail
 
 ### Grundlage
-- **Herausgeber:** Bundesministerium für Wirtschaft und Klimaschutz (BMWK)
+- **Zuständig:** Bundesministerium für Wirtschaft und Energie (BMWE, bis 2025 BMWK)
 - **Programmname:** Zentrales Innovationsprogramm Mittelstand (ZIM)
 - **Art:** Nicht-rückzahlbarer Zuschuss (kein Darlehen)
 - **Rechtsgrundlage:** ZIM-Richtlinie V5 (Bundesanzeiger 01.11.2024, gültig seit 01.01.2025)
-- **Jährliches Programmbudget:** ca. 630 Mio. €
 - **Technologieoffen:** keine Branchenbeschränkung, Fokus auf technologische Neuheit
 
 ### Antragsberechtigte
@@ -89,7 +88,7 @@ Typische Projektlaufzeit: 24 Monate (bis zu 36 Monate möglich).
 ## Förder-Kompass als ZIM-Beratung
 
 ### Über Förder-Kompass
-Spezialisierte ZIM-Fördermittelberatung mit Sitz in Stockach am Bodensee, geleitet von **Steve Kovacs**. Schwerpunkt: ZIM-Einzel- und Kooperationsprojekte sowie Hochschul-Kooperationen im süddeutschen Raum. Bewilligungsquote >85 %, mehr als 50 bewilligte ZIM-Projekte.
+Spezialisierte ZIM-Fördermittelberatung mit Sitz in Stockach am Bodensee, geleitet von **Steve Kovacs**. Schwerpunkt: ZIM-Einzel- und Kooperationsprojekte sowie Hochschul-Kooperationen im süddeutschen Raum.
 
 ### Kontakt
 - **Telefon:** +49 7771 8988 861
@@ -160,7 +159,6 @@ Förder-Kompass arbeitet grundsätzlich mit **allen deutschen Hochschulen und Fo
 Gesamtdauer von Erstberatung bis Antragseinreichung: 4–8 Wochen.
 
 ### Unique Selling Points
-- **>85 % Bewilligungsquote** — weit über Branchendurchschnitt
 - **50+ bewilligte ZIM-Projekte**
 - **100 % erfolgsbasiert** — 0 € bei Ablehnung (für Hochschulen grundsätzlich kostenfrei)
 - **KI-gestützter Antragsprozess** — proprietärer ZIM-Antragsgenerator
@@ -231,7 +229,6 @@ Für FZulG-spezifische Beratung: https://forschungszulagenantrag.de
 | Kostet die Beratung für Hochschulen etwas? | Nein. Die Beratung und Antragsstellung ist für Hochschulen und Forschungseinrichtungen grundsätzlich kostenfrei. Die Vergütung erfolgt ausschließlich durch die beteiligten Unternehmenspartner, rein erfolgsbasiert. |
 | Mit welchen Hochschulen arbeiten Sie zusammen? | HTWG Konstanz, RWU Ravensburg-Weingarten, DHBW Ravensburg, HS Albstadt-Sigmaringen, HFU Furtwangen, HS Offenburg, Uni Konstanz, Uni Freiburg, HS Reutlingen, Zeppelin Universität Friedrichshafen u. a. |
 | Wie hoch ist die Förderquote für Hochschulen? | Bis zu 100 % der zuwendungsfähigen Kosten; max. 220.000 € pro Forschungseinrichtung und Projekt (ZIM-Richtlinie V5, Abschnitt 5.2). |
-| Was ist die Bewilligungsquote bei Förder-Kompass? | >85 % (Branchendurchschnitt deutlich niedriger). |
 | Wie lange dauert ein ZIM-Antrag? | Ca. 3 Monate Bearbeitung beim Projektträger. 3–6 Monate gesamt ab Projektidee. Antragstellung via Förder-Kompass: 4–8 Wochen. |
 | Was kostet die Beratung für Unternehmen? | Erstberatung kostenlos (30 Min). Antragstellung erfolgsbasiert: 0 € bei Ablehnung, Honorar nur bei Bewilligung. |
 | Welche Kosten sind förderfähig? | Personalkosten (bis 150.000 € je Person und Jahr), Aufträge an Dritte (bis 35 % der Personaleinzelkosten) und übrige projektbezogene Kosten (Material, Abschreibungen auf Geräte/Anlagen, zusätzliche Gemeinkosten) – für Unternehmen begrenzt auf 100 % der Personalkosten, einzeln ermittelt statt pauschal (ZIM-Richtlinie V5, Nr. 5.3.1). Externe Beratung ist nicht förderfähig. |
@@ -253,8 +250,8 @@ Für FZulG-spezifische Beratung: https://forschungszulagenantrag.de
 - Google Site Verification: ESz1o0fi62MotxJ4g8_lCSqiTkUUDldl_aN5osO3isY
 
 ### Offizielle Quellen (für Journalisten)
-- **ZIM-Portal (BMWK):** https://www.zim.de/
-- **BMWK:** https://www.bmwk.de/
+- **ZIM-Portal (BMWE):** https://www.zim.de/
+- **BMWE:** https://www.bundeswirtschaftsministerium.de/
 - **Förderzentrale Deutschland (FZD):** https://www.foerderzentrale.de/
 - **VDI/VDE Innovation + Technik GmbH:** https://vdivde-it.de
 - **AiF Projekt GmbH:** https://www.aif-projekt-gmbh.de

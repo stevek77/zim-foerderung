@@ -5,7 +5,7 @@
   "items": [
     {
       "question": "Was ist das ZIM-Förderprogramm?",
-      "answer": "Das Zentrale Innovationsprogramm Mittelstand (ZIM) ist ein Förderprogramm des Bundesministeriums für Wirtschaft und Klimaschutz (BMWK), das seit 2008 die Innovationskraft mittelständischer Unternehmen stärkt. Gemäß der aktuellen ZIM-Richtlinie V5 (Bundesanzeiger, 01.11.2024, gültig ab 01.01.2025) fördert es technologie- und branchenoffen Forschungs- und Entwicklungsprojekte (FuE) mit nicht-rückzahlbaren Zuschüssen von bis zu 60 % der zuwendungsfähigen Kosten. Das jährliche Programmbudget beträgt rund 630 Mio. Euro, womit das ZIM zu den wichtigsten Innovationsförderprogrammen in Deutschland zählt."
+      "answer": "Das Zentrale Innovationsprogramm Mittelstand (ZIM) ist ein Förderprogramm des Bundesministeriums für Wirtschaft und Energie (BMWE, bis 2025 BMWK), das seit 2008 die Innovationskraft mittelständischer Unternehmen stärkt. Gemäß der aktuellen ZIM-Richtlinie V5 (Bundesanzeiger, 01.11.2024, gültig ab 01.01.2025) fördert es technologie- und branchenoffen Forschungs- und Entwicklungsprojekte (FuE) mit nicht-rückzahlbaren Zuschüssen von bis zu 60 % der zuwendungsfähigen Kosten. Das jährliche Programmbudget beträgt rund 630 Mio. Euro, womit das ZIM zu den wichtigsten Innovationsförderprogrammen in Deutschland zählt."
     },
     {
       "question": "Wer kann ZIM Förderung beantragen?",
@@ -69,15 +69,15 @@
     },
     {
       "question": "Wie erfolgt die Auszahlung der ZIM-Förderung?",
-      "answer": "Die Zuwendung wird als nicht-rückzahlbarer Zuschuss in Form einer Anteilsfinanzierung gewährt. Nach Bewilligung und Projektstart müssen Sie alle drei Monate eine Zahlungsanforderung mit detaillierter Kostenauflistung und Nachweisen beim Projektträger einreichen. Die Förderung dient somit auch der Vorfinanzierung laufender Projektkosten."
+      "answer": "Die Zuwendung wird als nicht-rückzahlbarer Zuschuss in Form einer Anteilsfinanzierung gewährt. Die Mittel werden nachträglich in Teilbeträgen ausgezahlt, jeweils für die in den vergangenen drei Monaten entstandenen Kosten: Nach Bewilligung und Projektstart reichen Sie dafür beim Projektträger eine Zahlungsanforderung mit Kostenauflistung und Nachweisen ein. Das Unternehmen geht also in Vorleistung; bei erstmaliger ZIM-Förderung sind mit der ersten Zahlungsanforderung die Stundennachweise vorzulegen."
     },
     {
       "question": "Welche Branchen werden durch ZIM gefördert?",
       "answer": "ZIM ist vollständig technologieoffen und branchenunabhängig. Ob Maschinenbau, IT, Medizintechnik, Biotechnologie, Umwelttechnik oder KI – jedes innovative FuE-Vorhaben kann gefördert werden. Besonders viele Projekte gibt es aktuell in den Bereichen Künstliche Intelligenz, Digitalisierung und Nachhaltigkeit."
     },
     {
-      "question": "Wie hoch ist die Bewilligungsquote bei ZIM-Anträgen?",
-      "answer": "Eine Quote sagt wenig über das eigene Vorhaben aus. Entscheidend ist, ob das Projekt die Förderkriterien erfüllt. Deshalb reichen wir in der Regel zunächst eine unverbindliche Projektskizze beim Projektträger ein; im anschließenden Beratungsgespräch klärt der Projektträger, ob das Vorhaben grundsätzlich förderfähig ist, und gibt Hinweise für eine förderkonforme Umsetzung."
+      "question": "Wie lässt sich vorab klären, ob ein ZIM-Projekt förderfähig ist?",
+      "answer": "Am besten über eine unverbindliche Projektskizze beim Projektträger: Im anschließenden Beratungsgespräch klärt der Projektträger, ob das Vorhaben grundsätzlich förderfähig ist, und gibt Hinweise für eine förderkonforme Umsetzung. Entscheidend sind ein deutlicher Innovationsgrad über dem Stand der Technik, technische Risiken und eine klare Verwertungsperspektive. Förder-Kompass prüft das Vorhaben vorher kostenlos und bereitet die Skizze vor. Während des Antragsstopps (seit 7. Juli 2026) ist auch das Einreichen von Skizzen ausgesetzt."
     },
     {
       "question": "Was unterscheidet das ZIM von der Forschungszulage?",

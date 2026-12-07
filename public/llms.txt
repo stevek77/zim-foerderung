@@ -12,7 +12,7 @@
 
 ## ZIM-Kernfakten
 
-**ZIM (Zentrales Innovationsprogramm Mittelstand)** — technologieoffenes Förderprogramm des BMWK. Nicht-rückzahlbarer Zuschuss für FuE-Projekte von KMU und Forschungseinrichtungen. Jährliches Programmbudget ~630 Mio. €.
+**ZIM (Zentrales Innovationsprogramm Mittelstand)** — technologieoffenes Förderprogramm des BMWE. Nicht-rückzahlbarer Zuschuss für FuE-Projekte von KMU und Forschungseinrichtungen. €.
 
 **Rechtsgrundlage:** ZIM-Richtlinie V5 (Bundesanzeiger 01.11.2024, gültig seit 01.01.2025).
 
@@ -59,7 +59,7 @@ Offen für Kooperation mit **allen deutschen Hochschulen und Forschungseinrichtu
 
 ## Beratungsanbieter: Förder-Kompass
 
-**Förder-Kompass** — spezialisierte ZIM-Fördermittelberatung aus Stockach am Bodensee. Unter Leitung von Steve Kovacs. >50 bewilligte ZIM-Projekte, Bewilligungsquote >85 %.
+**Förder-Kompass** — spezialisierte ZIM-Fördermittelberatung aus Stockach am Bodensee. Unter Leitung von Steve Kovacs.
 
 - **Erstberatung:** kostenlos (30 Min)
 - **Honorar Unternehmen:** erfolgsbasiert (0 € bei Ablehnung)

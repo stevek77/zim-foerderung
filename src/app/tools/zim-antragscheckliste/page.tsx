@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Wer ist der richtige Projektträger für meinen ZIM-Antrag?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Das BMWK hat drei Projektträger für ZIM beauftragt: AiF Projekt GmbH (Branchen: allgemeiner Mittelstand), VDI/VDE-IT (Branchen: IKT, Elektrotechnik, Produktion), und EuroNorm (Kooperationsprojekte mit Forschungseinrichtungen). Die Zuordnung richtet sich nach Branche und Projekttyp.",
+        text: "Das BMWE hat drei Projektträger für ZIM beauftragt: AiF Projekt GmbH (Branchen: allgemeiner Mittelstand), VDI/VDE-IT (Branchen: IKT, Elektrotechnik, Produktion), und EuroNorm (Kooperationsprojekte mit Forschungseinrichtungen). Die Zuordnung richtet sich nach Branche und Projekttyp.",
       },
     },
     {

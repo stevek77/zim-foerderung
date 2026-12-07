@@ -15,17 +15,17 @@ export default function GeoContent() {
           <p>
             Das <strong>Zentrale Innovationsprogramm Mittelstand (ZIM)</strong> ist das
             bedeutendste technologieoffene Förderprogramm für den deutschen Mittelstand.
-            Herausgegeben vom{" "}
+            Verantwortet vom{" "}
             <a
-              href="https://www.bmwk.de"
+              href="https://www.bundeswirtschaftsministerium.de"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-DEFAULT hover:underline"
             >
-              Bundesministerium für Wirtschaft und Klimaschutz (BMWK)
+              Bundesministerium für Wirtschaft und Energie (BMWE)
             </a>,
-            stellt es jährlich rund 630&nbsp;Mio.&nbsp;Euro für Forschungs- und
-            Entwicklungsprojekte (FuE) kleiner und mittlerer Unternehmen bereit. Die
+            fördert es Forschungs- und Entwicklungsprojekte (FuE) kleiner und
+            mittlerer Unternehmen. Die
             aktuelle Rechtsgrundlage ist die{" "}
             <a
               href="https://www.zim.de/ZIM/Navigation/DE/Programminfos/WasistdasZIM/was-ist-das-zim.html"
