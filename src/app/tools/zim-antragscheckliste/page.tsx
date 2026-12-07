@@ -233,12 +233,11 @@ export default function ZimAntragschecklisteSeite() {
             <div className="mb-3 flex items-center gap-2">
               <AlertTriangle className="h-5 w-5 text-amber-700" />
               <h3 className="text-lg font-semibold text-amber-900">
-                Wichtiger Hinweis zur Bewilligungsquote
+                Wichtiger Hinweis zur Antragsvorbereitung
               </h3>
             </div>
             <p className="text-slate-700">
-              Nach Angaben des BMWE wird etwa jeder zweite ZIM-Antrag bewilligt. Entscheidend
-              ist eine saubere Antragsvorbereitung. Der häufigste
+              Entscheidend ist eine saubere Antragsvorbereitung. Der häufigste
               Ablehnungsgrund ist <em>nicht</em> fehlende Innovation, sondern
               eine mangelhaft dokumentierte Abgrenzung zum Stand der Technik.
             </p>

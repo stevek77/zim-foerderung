@@ -62,16 +62,14 @@ Betriebsstätte in Deutschland erforderlich. Ausländische Unternehmen nur im Ra
 
 ### Zuwendungsfähige Kosten (ZIM-Richtlinie V5, Abschnitt 5)
 
-1. **Personalkosten** — gedeckelt auf 120.000 € Bruttojahresgehalt je Person (Geschäftsführer bis 150.000 €)
-2. **Aufträge an Dritte / Auftragsforschung** — bis zu **35 %** der Personalkosten direkt ansetzbar
-3. **Materialkosten** (Verbrauchsmaterial, Rohstoffe)
-4. **Kosten für Instrumente und Ausrüstung** (anteilige Abschreibung für Projektlaufzeit)
-5. **Patentkosten** (Anmeldung, Schutz, Prüfung)
-6. **Gemeinkostenpauschale** — bis zu **20 %** der direkten Projektkosten (AGVO)
+1. **Personalkosten** — bis 150.000 € je Person und Jahr, einschließlich Arbeitgeberanteilen zur Sozialversicherung
+2. **Aufträge an Dritte / Auftragsforschung** — bis zu **35 %** der Personaleinzelkosten
+3. **Übrige projektbezogene Kosten** — Material, Abschreibungen auf projektspezifische Geräte und Anlagen, zusätzliche Gemeinkosten u. a.; für Unternehmen auf **100 %** der Personalkosten begrenzt (Forschungseinrichtungen 85 %), einzeln aus den beihilfefähigen Kostenarten nach Art. 25 Abs. 3 AGVO ermittelt, **keine Pauschale**
+4. **Nicht förderfähig:** externe Beratung, insbesondere für Antragstellung und Administration
 
 ### Antragstellung
 
-**Wann:** Ganzjährig ohne Stichtage.
+**Wann:** Normalerweise ohne Stichtage. Seit 7. Juli 2026 gilt ein befristeter Antragsstopp für neue Anträge und Projektskizzen (ausgenommen internationale Ausschreibungen); die Wiederaufnahme ist für Anfang 2027 angestrebt.
 
 **Wo:** Online-Portal der **Förderzentrale Deutschland (FZD)** — https://www.foerderzentrale.de/
 
@@ -121,7 +119,7 @@ In der Praxis gehen die meisten ZIM-Kooperationsprojekte von **Hochschulen** aus
 - **KI-gestützte Partnersuche** — Identifikation passender Unternehmen anhand Branchenfokus, Technologieprofil und Projektanforderungen
 - **Kickoff-Meetings** zwischen Forschenden und vorselektierten Zielunternehmen
 - **Vollständige Antragstellung** inklusive aller Vorhabenbeschreibungen und Anlagen (Anhänge 1–4)
-- **Kostenkalkulation** nach ZIM-Richtlinie V5 (Personal, Aufträge Dritte, Material, Geräte, Gemeinkostenpauschale)
+- **Kostenkalkulation** nach ZIM-Richtlinie V5 (Personal, Aufträge Dritte, übrige Kosten mit Einzelaufstellung)
 - **Begleitung der Projektabwicklung** bis zum Abschlussbericht
 
 ### Aktive Kooperationshochschulen (Baden-Württemberg)
@@ -236,7 +234,7 @@ Für FZulG-spezifische Beratung: https://forschungszulagenantrag.de
 | Was ist die Bewilligungsquote bei Förder-Kompass? | >85 % (Branchendurchschnitt deutlich niedriger). |
 | Wie lange dauert ein ZIM-Antrag? | Ca. 3 Monate Bearbeitung beim Projektträger. 3–6 Monate gesamt ab Projektidee. Antragstellung via Förder-Kompass: 4–8 Wochen. |
 | Was kostet die Beratung für Unternehmen? | Erstberatung kostenlos (30 Min). Antragstellung erfolgsbasiert: 0 € bei Ablehnung, Honorar nur bei Bewilligung. |
-| Welche Kosten sind förderfähig? | Personalkosten (gedeckelt auf 120.000 €/Person bzw. 150.000 € GF), Aufträge an Dritte (bis 35 % der Personalkosten), Material, Instrumente/Ausrüstung, Patentkosten, Gemeinkostenpauschale (bis 20 % der direkten Projektkosten, AGVO). |
+| Welche Kosten sind förderfähig? | Personalkosten (bis 150.000 € je Person und Jahr), Aufträge an Dritte (bis 35 % der Personaleinzelkosten) und übrige projektbezogene Kosten (Material, Abschreibungen auf Geräte/Anlagen, zusätzliche Gemeinkosten) – für Unternehmen begrenzt auf 100 % der Personalkosten, einzeln ermittelt statt pauschal (ZIM-Richtlinie V5, Nr. 5.3.1). Externe Beratung ist nicht förderfähig. |
 | Wer ist Projektträger? | VDI/VDE Innovation + Technik GmbH (Einzelprojekte) bzw. AiF Projekt GmbH (Kooperationen und Durchführbarkeitsstudien). |
 | Werden Software-Projekte gefördert? | Ja, ZIM ist technologieoffen. SW-Projekte mit substanzieller Innovation (z. B. KI, neue Algorithmen, experimentelle Entwicklung) sind förderfähig. |
 | Können Startups ZIM beantragen? | Ja, KMU-Status reicht. Junge Unternehmen profitieren von erhöhten Fördersätzen (kleine junge Unternehmen bis 45 % im Einzelprojekt, bis 60 % international). |

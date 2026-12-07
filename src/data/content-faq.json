@@ -21,11 +21,11 @@
     },
     {
       "question": "Wie hoch ist die ZIM Förderung bei Kooperationsprojekten?",
-      "answer": "Kooperationsprojekte können in der Summe mit bis zu 3 Millionen Euro gefördert werden. Pro Unternehmens-Teilprojekt liegt die maximale Förderung bei 560.000 Euro, pro beteiligte Forschungseinrichtung bei 280.000 Euro. Die Förderquoten bewegen sich zwischen 30 und 60 Prozent und fallen höher aus als bei Einzelprojekten."
+      "answer": "Kooperationsprojekte können in der Summe mit bis zu 3 Millionen Euro gefördert werden. Pro Unternehmens-Teilprojekt sind bis zu 560.000 Euro förderfähige Kosten möglich, pro beteiligter Forschungseinrichtung bis zu 280.000 Euro. Das sind förderfähige Kosten, nicht der Zuschuss: Auf sie wird die individuelle Förderquote von 30 bis 60 Prozent angewendet."
     },
     {
       "question": "Welche Kosten werden durch ZIM gefördert?",
-      "answer": "Gemäß ZIM-Richtlinie V5 werden primär Personalkosten der am Projekt beteiligten Mitarbeiter gefördert (maximal 120.000 Euro Bruttojahresgehalt je Person, bei Geschäftsführern bis zu 150.000 Euro). Darüber hinaus sind projektbezogene Kosten für Instrumente und Ausrüstung, Auftragsforschung und Beratung (max. 25 % der Personalkosten), Patentkosten sowie Gemeinkosten und sonstige Betriebskosten mit direktem Projektbezug zuwendungsfähig."
+      "answer": "Gefördert werden die Personalkosten der am Projekt arbeitenden Mitarbeitenden – bis 150.000 € pro Person und Jahr, einschließlich der Arbeitgeberanteile zur Sozialversicherung –, Aufträge an Dritte bis 35 % der Personaleinzelkosten sowie die übrigen projektbezogenen Kosten. Diese übrigen Kosten, etwa Material, Abschreibungen auf projektspezifische Geräte und Anlagen oder zusätzliche Gemeinkosten, sind für Unternehmen auf höchstens 100 % der Personalkosten begrenzt, für Forschungseinrichtungen auf 85 %. Sie werden nicht pauschal angesetzt, sondern aus den beihilfefähigen Kostenarten ermittelt – dafür ist eine Aufstellung der einzelnen Kosten nötig. Nicht förderfähig sind externe Beratungskosten, etwa für die Antragstellung (ZIM-Richtlinie V5, Nr. 5.3.1)."
     },
     {
       "question": "Was sind die Voraussetzungen für eine ZIM Förderung?",
@@ -33,11 +33,11 @@
     },
     {
       "question": "Wann und wo kann ich einen ZIM-Antrag stellen?",
-      "answer": "ZIM-Anträge können jederzeit über das Online-Portal der Förderzentrale Deutschland (FZD) unter foerderzentrale.de volldigitalisiert eingereicht werden. Es gibt keine festen Stichtage oder Einreichungsfristen – das ZIM ist ganzjährig geöffnet. Wichtig: Das Projekt darf nicht vor Antragseingang begonnen werden (sogenannter vorzeitiger Maßnahmenbeginn führt zum Ausschluss)."
+      "answer": "Der ZIM-Antrag wird vor Projektbeginn über das Portal foerderzentrale.de beim zuständigen Projektträger gestellt – als Einzelprojekt eines Unternehmens oder als Kooperationsprojekt mit weiteren Unternehmen oder Forschungseinrichtungen. Normalerweise gibt es keine Stichtage. Das Projekt darf nicht vor Antragseingang begonnen werden. Wichtig: Seit dem 7. Juli 2026 nimmt das BMWE vorübergehend keine neuen ZIM-Anträge und Projektskizzen an; ausgenommen sind Anträge mit internationalen Partnern in offenen Ausschreibungen. Die Wiederaufnahme ist für Anfang 2027 angestrebt. Wir bereiten Vorhaben jetzt so vor, dass sie bei Wiederöffnung sofort eingereicht werden können."
     },
     {
       "question": "Wie lange dauert die Bearbeitung eines ZIM-Antrags?",
-      "answer": "Die Bearbeitungszeit beim Projektträger beträgt in der Regel rund drei Monate vom Antragseingang bis zur Förderentscheidung. Die Dauer hängt wesentlich davon ab, wie schnell Antragsteller angeforderte Ergänzungen nachreichen. Planen Sie inklusive interner Vorbereitung insgesamt mit circa drei bis sechs Monaten."
+      "answer": "Von der Beauftragung bis zur Einreichung vergehen meist vier bis sechs Wochen; bei Kooperationsprojekten mit vielen Partnern kann die Abstimmung im Konsortium bis zu drei Monate dauern. Die Bearbeitungszeit beim Projektträger beträgt anschließend in der Regel rund drei Monate bis zur Förderentscheidung; sie hängt auch davon ab, wie schnell angeforderte Ergänzungen nachgereicht werden."
     },
     {
       "question": "Was kostet die ZIM-Beratung durch Förder-Kompass?",
@@ -45,7 +45,7 @@
     },
     {
       "question": "Kann man ZIM mit der Forschungszulage kombinieren?",
-      "answer": "Ja, eine Kombination ist möglich und kann sehr attraktiv sein, solange eine klare Trennung der geförderten Kosten erfolgt. Eine doppelte Förderung derselben Kostenposition ist ausgeschlossen. Personalzeiten müssen sauber dokumentiert und den jeweiligen Programmen zugeordnet werden."
+      "answer": "Ja, wenn die Vorhaben getrennt sind und die Kosten eindeutig zugeordnet werden können – dieselben Kosten werden nicht doppelt gefördert. Häufig nutzen Unternehmen zuerst die Forschungszulage für bereits geleistete Entwicklungsarbeit und danach ZIM für die Weiterentwicklung von Prototypen bis kurz vor die Marktreife."
     },
     {
       "question": "Was ist ZIM International (IraSME)?",
@@ -77,11 +77,11 @@
     },
     {
       "question": "Wie hoch ist die Bewilligungsquote bei ZIM-Anträgen?",
-      "answer": "Die offizielle Bewilligungsquote liegt bei circa 50-60% aller eingereichten Anträge. Professionelle Vorbereitung verbessert die Chancen deutlich, da wir die Projektidee vorab auf Förderfähigkeit prüfen und den Antrag optimal aufbereiten."
+      "answer": "Eine Quote sagt wenig über das eigene Vorhaben aus. Entscheidend ist, ob das Projekt die Förderkriterien erfüllt. Deshalb reichen wir in der Regel zunächst eine unverbindliche Projektskizze beim Projektträger ein; im anschließenden Beratungsgespräch klärt der Projektträger, ob das Vorhaben grundsätzlich förderfähig ist, und gibt Hinweise für eine förderkonforme Umsetzung."
     },
     {
       "question": "Was unterscheidet das ZIM von der Forschungszulage?",
-      "answer": "Das ZIM richtet sich ausschließlich an KMU und erfordert die Antragstellung vor Projektbeginn, bietet dafür aber eine Vorfinanzierung per Zuschuss mit bis zu 3 Mio. Euro. Die Forschungszulage steht allen Unternehmensgrößen offen, kann rückwirkend beantragt werden, ist aber eine steuerliche Förderung mit nachträglicher Erstattung. Beide Programme lassen sich bei sauberer Kostentrennung kombinieren."
+      "answer": "ZIM ist ein Zuschuss, der vor Projektbeginn beantragt wird. Die Forschungszulage ist eine steuerliche Förderung: Sie wird auf die Steuer angerechnet, ein Überschuss ausgezahlt, und sie kann auch für laufende oder abgeschlossene Vorhaben beantragt werden. ZIM steht KMU offen, die Forschungszulage allen steuerpflichtigen Unternehmen. Beide lassen sich kombinieren, wenn die Vorhaben getrennt sind und die Kosten eindeutig zugeordnet werden können. Den direkten Vergleich zeigt foerder-kompass.de/tools/forschungszulage-vs-zim/."
     },
     {
       "question": "Können Personalkosten für Geschäftsführer gefördert werden, auch wenn diese kein Gehalt beziehen?",
