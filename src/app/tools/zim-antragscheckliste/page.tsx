@@ -51,7 +51,7 @@ const faqSchema = {
       name: "Wer ist der richtige Projektträger für meinen ZIM-Antrag?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Das BMWK hat drei Projektträger für ZIM beauftragt: AiF Projekt GmbH (Branchen: allgemeiner Mittelstand), VDI/VDE-IT (Branchen: IKT, Elektrotechnik, Produktion), und EuroNorm (Kooperationsprojekte mit Forschungseinrichtungen). Die Zuordnung richtet sich nach Branche und Projekttyp.",
+        text: "Das BMWE hat drei Projektträger für ZIM beauftragt: AiF Projekt GmbH (Branchen: allgemeiner Mittelstand), VDI/VDE-IT (Branchen: IKT, Elektrotechnik, Produktion), und EuroNorm (Kooperationsprojekte mit Forschungseinrichtungen). Die Zuordnung richtet sich nach Branche und Projekttyp.",
       },
     },
     {
@@ -233,12 +233,11 @@ export default function ZimAntragschecklisteSeite() {
             <div className="mb-3 flex items-center gap-2">
               <AlertTriangle className="h-5 w-5 text-amber-700" />
               <h3 className="text-lg font-semibold text-amber-900">
-                Wichtiger Hinweis zur Bewilligungsquote
+                Wichtiger Hinweis zur Antragsvorbereitung
               </h3>
             </div>
             <p className="text-slate-700">
-              Nach Angaben des BMWE wird etwa jeder zweite ZIM-Antrag bewilligt. Entscheidend
-              ist eine saubere Antragsvorbereitung. Der häufigste
+              Entscheidend ist eine saubere Antragsvorbereitung. Der häufigste
               Ablehnungsgrund ist <em>nicht</em> fehlende Innovation, sondern
               eine mangelhaft dokumentierte Abgrenzung zum Stand der Technik.
             </p>

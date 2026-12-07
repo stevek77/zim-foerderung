@@ -30,9 +30,20 @@ const hochschulFaqData = [
       "Ja, insbesondere für die administrative und organisatorische Abwicklung sind wir Partner für die beteiligten Unternehmen. Wir fungieren als Brücke zu den Drittmittelstellen der Hochschulen und unterstützen z.\u202fB. bei Zwischen- und Abschlussberichten, Projekt-Kooperationsverträgen und der Verwertung von Erfindungen.",
   },
   {
+    question: "Wie läuft ein ZIM-Kooperationsprojekt mit einer Hochschule?",
+    answer:
+      "Unternehmen und Hochschule beantragen gemeinsam, jeder Partner für sein eigenes Teilprojekt. Je Forschungseinrichtung werden bis 280.000 € Kosten anerkannt, das Gesamtprojekt kann bis 3 Mio. € umfassen. Die Hochschule bereitet den Antrag und die Unterlagen für ihr Teilvorhaben selbst vor; Förder-Kompass erstellt die Gesamtvorhabenbeschreibung und koordiniert die Partner. Für die Hochschule entstehen dabei keine Kosten. Hinweis: Seit dem 7. Juli 2026 nimmt das BMWE vorübergehend keine neuen ZIM-Anträge und Projektskizzen an (ausgenommen internationale Ausschreibungen); die Wiederaufnahme ist für Anfang 2027 angestrebt.",
+  },
+  {
     question: "Wie entsteht ein ZIM-Antrag?",
     answer:
-      "Wir beginnen in der Regel mit einer ZIM-Projektskizze, die wir mit dem Projektträger besprechen, um eine abgestimmte Roadmap für die Antragstellung zu erreichen. Förder-Kompass koordiniert dann die Antragstellung mit allen Vorhabenbeschreibungen und Anlagen.",
+      "Wir beginnen in der Regel mit einer ZIM-Projektskizze, die wir mit dem Projektträger besprechen, um eine abgestimmte Roadmap für die Antragstellung zu erreichen. Förder-Kompass erstellt dann die Gesamtvorhabenbeschreibung und koordiniert die Antragstellung; die Hochschule bereitet Antrag und Unterlagen für ihr Teilvorhaben selbst vor.",
+  },
+  {
+    question:
+      "Wie finde ich als Unternehmen einen geeigneten Hochschulpartner für mein ZIM-Kooperationsprojekt?",
+    answer:
+      "Förder-Kompass sucht auch für Unternehmen passende Forschungspartner. Dafür beschreiben wir die Projektidee gemeinsam mit dem Unternehmen oder Konsortium und suchen mit diesem Profil über Transferstellen, unser Netzwerk und eine KI-gestützte Recherche nach Forschungsprofilen. Entscheidend ist, dass die Einrichtung das fehlende Know-how ins Projekt bringt. Für Unternehmen wird die Partnersuche nach Aufwand abgerechnet.",
   },
   {
     question:

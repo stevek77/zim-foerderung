@@ -54,7 +54,7 @@ const personSchema = {
     "Forschungszulage",
     "Fördermittelberatung",
     "Innovationsförderung KMU",
-    "BMWK-Förderprogramme",
+    "BMWE-Förderprogramme",
     "Hochschul-Kooperationen ZIM",
   ],
 };

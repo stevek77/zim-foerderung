@@ -15,17 +15,17 @@ export default function GeoContent() {
           <p>
             Das <strong>Zentrale Innovationsprogramm Mittelstand (ZIM)</strong> ist das
             bedeutendste technologieoffene Förderprogramm für den deutschen Mittelstand.
-            Herausgegeben vom{" "}
+            Verantwortet vom{" "}
             <a
-              href="https://www.bmwk.de"
+              href="https://www.bundeswirtschaftsministerium.de"
               target="_blank"
               rel="noopener noreferrer"
               className="text-primary-DEFAULT hover:underline"
             >
-              Bundesministerium für Wirtschaft und Klimaschutz (BMWK)
+              Bundesministerium für Wirtschaft und Energie (BMWE)
             </a>,
-            stellt es jährlich rund 630&nbsp;Mio.&nbsp;Euro für Forschungs- und
-            Entwicklungsprojekte (FuE) kleiner und mittlerer Unternehmen bereit. Die
+            fördert es Forschungs- und Entwicklungsprojekte (FuE) kleiner und
+            mittlerer Unternehmen. Die
             aktuelle Rechtsgrundlage ist die{" "}
             <a
               href="https://www.zim.de/ZIM/Navigation/DE/Programminfos/WasistdasZIM/was-ist-das-zim.html"
@@ -70,19 +70,22 @@ export default function GeoContent() {
             Welche Kosten werden gefördert?
           </h3>
           <p>
-            Zuwendungsfähig sind primär Personalkosten (gedeckelt auf
-            120.000&nbsp;€ Bruttojahresgehalt je Person, bei Geschäftsführern bis zu
-            150.000&nbsp;€). Hinzu kommen Auftragsforschung und Beratungsleistungen
-            (max. 25&nbsp;% der Personalkosten), Kosten für Instrumente und Ausrüstung,
-            Patentkosten sowie projektbezogene Gemeinkosten. Alle Angaben gemäß
-            ZIM-Richtlinie V5, Abschnitt 5.
+            Zuwendungsfähig sind die Personalkosten der am Projekt arbeitenden
+            Mitarbeitenden (bis 150.000&nbsp;€ je Person und Jahr, einschließlich der
+            Arbeitgeberanteile zur Sozialversicherung), Aufträge an Dritte bis
+            35&nbsp;% der Personaleinzelkosten sowie die übrigen projektbezogenen
+            Kosten wie Material, Abschreibungen auf projektspezifische Geräte und
+            zusätzliche Gemeinkosten. Die übrigen Kosten sind für Unternehmen auf
+            100&nbsp;% der Personalkosten begrenzt und werden einzeln ermittelt, nicht
+            pauschal. Externe Beratung, etwa für die Antragstellung, ist nicht
+            förderfähig. Alle Angaben gemäß ZIM-Richtlinie V5, Abschnitt 5.
           </p>
 
           <h3 className="text-[1.25rem] font-semibold mt-8 mb-3">
             Antragstellung und Bearbeitungsdauer
           </h3>
           <p>
-            ZIM-Anträge werden ganzjährig und ohne Stichtage über das{" "}
+            ZIM-Anträge werden normalerweise ohne Stichtage über das{" "}
             <a
               href="https://www.foerderzentrale.de"
               target="_blank"
@@ -96,6 +99,10 @@ export default function GeoContent() {
             (Einzelprojekte) bzw. AiF Projekt GmbH (Kooperationsprojekte) – beträgt in
             der Regel rund drei Monate. Vom internen Projektstart bis zur
             Förderentscheidung sollte man insgesamt drei bis sechs Monate einplanen.
+            Seit dem 7.&nbsp;Juli&nbsp;2026 nimmt das BMWE allerdings vorübergehend
+            keine neuen ZIM-Anträge und Projektskizzen an (ausgenommen Anträge mit
+            internationalen Partnern in offenen Ausschreibungen); die Wiederaufnahme
+            ist für Anfang 2027 angestrebt.
           </p>
 
           <h3 className="text-[1.25rem] font-semibold mt-8 mb-3">

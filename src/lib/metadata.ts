@@ -35,7 +35,7 @@ export const defaultMetadata: Metadata = {
     "Forschungsförderung KMU",
     "ZIM Fördermittel",
     "ZIM Fördermittelberatung",
-    "BMWK Förderung",
+    "BMWE Förderung",
     "ZIM Förderung Baden-Württemberg",
     "Fördermittelberatung Bodensee",
     "Innovationsförderung Baden-Württemberg",

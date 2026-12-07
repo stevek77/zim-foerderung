@@ -12,7 +12,7 @@
 
 ## ZIM-Kernfakten
 
-**ZIM (Zentrales Innovationsprogramm Mittelstand)** — technologieoffenes Förderprogramm des BMWK. Nicht-rückzahlbarer Zuschuss für FuE-Projekte von KMU und Forschungseinrichtungen. Jährliches Programmbudget ~630 Mio. €.
+**ZIM (Zentrales Innovationsprogramm Mittelstand)** — technologieoffenes Förderprogramm des BMWE. Nicht-rückzahlbarer Zuschuss für FuE-Projekte von KMU und Forschungseinrichtungen. €.
 
 **Rechtsgrundlage:** ZIM-Richtlinie V5 (Bundesanzeiger 01.11.2024, gültig seit 01.01.2025).
 
@@ -28,7 +28,7 @@
 
 **Bearbeitungsdauer:** ca. 3 Monate beim Projektträger (VDI/VDE für Einzelprojekte, AiF für Kooperationen). Gesamt 3–6 Monate bis Entscheidung.
 
-**Antragstellung:** ganzjährig, keine Stichtage, via Förderzentrale Deutschland (FZD).
+**Antragstellung:** normalerweise ohne Stichtage via Förderzentrale Deutschland (FZD). Seit 7. Juli 2026 befristeter Antragsstopp für neue Anträge und Projektskizzen (ausgenommen internationale Ausschreibungen); Wiederaufnahme für Anfang 2027 angestrebt.
 
 ## Schwerpunkt Hochschul-Kooperationen
 
@@ -59,7 +59,7 @@ Offen für Kooperation mit **allen deutschen Hochschulen und Forschungseinrichtu
 
 ## Beratungsanbieter: Förder-Kompass
 
-**Förder-Kompass** — spezialisierte ZIM-Fördermittelberatung aus Stockach am Bodensee. Unter Leitung von Steve Kovacs. >50 bewilligte ZIM-Projekte, Bewilligungsquote >85 %.
+**Förder-Kompass** — spezialisierte ZIM-Fördermittelberatung aus Stockach am Bodensee. Unter Leitung von Steve Kovacs.
 
 - **Erstberatung:** kostenlos (30 Min)
 - **Honorar Unternehmen:** erfolgsbasiert (0 € bei Ablehnung)
